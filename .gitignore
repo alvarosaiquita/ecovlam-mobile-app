@@ -1,0 +1,42 @@
+# === Android / Kotlin / Gradle ===
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle
+.gradle/
+build/
+
+# Signing
+*.jks
+*.keystore
+
+# Google Services (contains API keys - add back manually)
+# app/google-services.json
+
+# APK files
+*.apk
+*.aab
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+*.swp
+*.swo

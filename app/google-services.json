@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "41396705155",
+    "project_id": "ecovlam",
+    "storage_bucket": "ecovlam.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41396705155:android:b5e6677c06b3c0c352c8b6",
+        "android_client_info": {
+          "package_name": "com.ecovlan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "41396705155-vmt3v5ebpp06umkobk0fm94qbcdn6mie.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgQILRCXfYBCOiWgFcR2s_YfKQo9omZ3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "41396705155-vmt3v5ebpp06umkobk0fm94qbcdn6mie.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

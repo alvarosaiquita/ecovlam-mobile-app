@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Principal"
+        android:icon="@mipmap/icono_home"
+        android:id="@+id/principal2"/>
+    <item android:title="Mapa"
+        android:icon="@mipmap/icono_mapa"
+        android:id="@+id/mapa2"/>
+    <item android:title="Movimientos"
+        android:icon="@mipmap/icono_movimientos3"
+        android:id="@+id/movimientos2"/>
+    <item android:title="Perfil"
+        android:icon="@mipmap/icono_usuario"
+        android:id="@+id/perfil2"/>
+</menu>

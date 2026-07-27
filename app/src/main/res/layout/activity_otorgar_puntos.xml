@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_verde_oscuro"
+    tools:context=".OtorgarPuntos">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@drawable/color_degradado1"
+        android:elevation="8dp"
+        app:titleTextColor="@color/white"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/imgSuperior"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:elevation="8dp"
+        app:srcCompat="@mipmap/superior_principal2_c"
+        tools:ignore="MissingConstraints" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="100dp"
+            tools:ignore="MissingConstraints">
+
+            <TextView
+                android:id="@+id/txtReciclaje"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="0dp"
+                android:layout_marginEnd="0dp"
+                android:fontFamily="@font/open_sans"
+                android:gravity="center"
+                android:text="Reciclaje"
+                android:textColor="@color/color_gris"
+                android:textSize="25sp" />
+
+            <RelativeLayout
+                android:id="@+id/rl1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginBottom="0dp"
+                android:layout_below="@+id/txtReciclaje"
+                android:padding="15dp"
+                android:background="@drawable/otorgar_puntos_bg"
+                android:backgroundTint="@color/color_gris"
+                android:alpha=".8"
+                tools:ignore="MissingConstraints">
+
+                <RelativeLayout
+                    android:id="@+id/rlline1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <RelativeLayout
+                        android:id="@+id/rl1a"
+                        android:layout_width="93dp"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:id="@+id/lblNombre"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="Nombre"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp" />
+                    </RelativeLayout>
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="0dp"
+                        android:layout_toEndOf="@+id/rl1a">
+
+                        <TextView
+                            android:id="@+id/valorNombre"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="Roberto"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+                    </RelativeLayout>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/rlline2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/rlline1"
+                    android:layout_marginTop="0dp">
+
+                    <RelativeLayout
+                        android:id="@+id/rl1b"
+                        android:layout_width="93dp"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:id="@+id/lblApellido"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="Apellido"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="0dp"
+                        android:layout_toEndOf="@+id/rl1b">
+
+                        <TextView
+                            android:id="@+id/valorApellido"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="Sanchez"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+                    </RelativeLayout>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/rlline3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/rlline2"
+                    android:layout_marginTop="0dp">
+
+                    <RelativeLayout
+                        android:id="@+id/rll3a"
+                        android:layout_width="93dp"
+                        android:layout_height="match_parent">
+
+                        <TextView
+                            android:id="@+id/lblCorreo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="25dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="Correo"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="0dp"
+                        android:layout_toEndOf="@+id/rll3a">
+
+                        <TextView
+                            android:id="@+id/valorCorreo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="roberts5@gmail.com"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+                    </RelativeLayout>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/rlline4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/rlline3"
+                    android:layout_marginTop="0dp">
+
+                    <RelativeLayout
+                        android:id="@+id/rll4a"
+                        android:layout_width="93dp"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:id="@+id/lblDNI"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="DNI"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="0dp"
+                        android:layout_toEndOf="@+id/rll4a">
+
+                        <TextView
+                            android:id="@+id/valorDNI"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="33254414"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+                    </RelativeLayout>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/rlline5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/rlline4"
+                    android:layout_marginTop="0dp">
+
+                    <RelativeLayout
+                        android:id="@+id/rll5a"
+                        android:layout_width="93dp"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:id="@+id/lblTeléfono"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="Teléfono"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="0dp"
+                        android:layout_toEndOf="@+id/rll5a">
+
+                        <TextView
+                            android:id="@+id/valorTelefono"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="3884945587"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+                    </RelativeLayout>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/rlline6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/rlline5"
+                    android:layout_marginTop="0dp">
+
+                    <RelativeLayout
+                        android:id="@+id/rll6a"
+                        android:layout_width="93dp"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:id="@+id/lblBarrio"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="Barrio"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="0dp"
+                        android:layout_toEndOf="@+id/rll6a">
+
+                        <TextView
+                            android:id="@+id/valorBarrio"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_alignParentLeft="true"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:fontFamily="@font/segoe_ui"
+                            android:text="Chijra"
+                            android:textColor="@color/color_verde_oscuro"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+                    </RelativeLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/rl4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/rl1"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/search_view_bg">
+
+                <RelativeLayout
+                    android:id="@+id/rl2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginEnd="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="@drawable/otorgar_puntos_bg"
+                    android:backgroundTint="@color/color_gris"
+                    android:alpha=".8"
+                    android:padding="15dp">
+
+                    <RelativeLayout
+                        android:id="@+id/rlline7"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <RelativeLayout
+                            android:id="@+id/rl7a"
+                            android:layout_width="150dp"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:id="@+id/lblMaterial"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentLeft="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_marginEnd="16dp"
+                                android:layout_marginRight="16dp"
+                                android:fontFamily="@font/segoe_ui"
+                                android:text="Material"
+                                android:textColor="@color/color_verde_oscuro"
+                                android:textSize="18sp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="0dp"
+                            android:layout_toEndOf="@+id/rl7a">
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="12dp"
+                                android:id="@+id/tilMaterial"
+                                android:clipToOutline="false"
+                                android:textColorHint="@color/color_verde_oscuro"
+                                app:boxStrokeWidth="3dp"
+                                android:outlineAmbientShadowColor="@color/color_gris"
+                                android:outlineSpotShadowColor="@color/color_gris"
+                                app:boxCornerRadiusBottomStart="30dp"
+                                app:boxCornerRadiusBottomEnd="30dp"
+                                app:boxCornerRadiusTopEnd="30dp"
+                                app:boxCornerRadiusTopStart="30dp"
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+                                <AutoCompleteTextView
+                                    android:id="@+id/ddmMaterial"
+                                    android:text="Plástico"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/segoe_ui"
+                                    android:textStyle="bold"
+                                    android:inputType="none"
+                                    android:textSize="18sp"
+                                    android:textColorHint="@color/color_verde_oscuro"
+                                    app:simpleItems="@array/materiales"/>
+                            </com.google.android.material.textfield.TextInputLayout>
+                        </RelativeLayout>
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/rlline8"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/rlline7"
+                        android:layout_marginTop="0dp">
+
+                        <RelativeLayout
+                            android:id="@+id/rl8b"
+                            android:layout_width="150dp"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:id="@+id/lblCantidad"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentLeft="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_marginEnd="16dp"
+                                android:layout_marginRight="16dp"
+                                android:fontFamily="@font/segoe_ui"
+                                android:text="Cantidad"
+                                android:textColor="@color/color_verde_oscuro"
+                                android:textSize="18sp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:id="@+id/rlCantidad"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="0dp"
+                            android:layout_toEndOf="@+id/rl8b">
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:layout_width="100dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="12dp"
+                                android:id="@+id/txtinCantidad"
+                                android:clipToOutline="false"
+                                android:textColorHint="@color/color_verde_oscuro"
+                                app:boxStrokeWidth="3dp"
+                                android:outlineAmbientShadowColor="@color/color_gris"
+                                android:outlineSpotShadowColor="@color/color_gris"
+                                app:boxCornerRadiusBottomStart="30dp"
+                                app:boxCornerRadiusBottomEnd="30dp"
+                                app:boxCornerRadiusTopEnd="30dp"
+                                app:boxCornerRadiusTopStart="30dp"
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/tietCantidad"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/segoe_ui"
+                                    android:textColor="@color/color_verde_oscuro"
+                                    android:inputType="number"
+                                    android:textStyle="bold"
+                                    android:textSize="18sp"
+                                    android:maxLength="7"/>
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                            <TextView
+                                android:id="@+id/lblGg"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginStart="5dp"
+                                android:layout_toEndOf="@id/txtinCantidad"
+                                android:fontFamily="@font/segoe_ui"
+                                android:text="gr"
+                                android:textColor="@color/color_verde_oscuro"
+                                android:textSize="18sp"
+                                android:textStyle="bold"
+                                tools:ignore="NotSibling" />
+                        </RelativeLayout>
+
+
+                    </RelativeLayout>
+                </RelativeLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAniadir"
+                    android:layout_width="200dp"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/rl2"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="@drawable/boton_aniadir_efecto"
+                    android:fontFamily="@font/open_sans"
+                    android:text="AÑADIR"
+                    android:textColor="@color/color_verde_oscuro"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="@null"
+                    app:cornerRadius="20dp"/>
+
+                <RelativeLayout
+                    android:id="@+id/rl3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="@drawable/boton_aniadir"
+                    android:padding="10dp"
+                    android:alpha=".8"
+                    android:gravity="center"
+                    android:layout_below="@+id/btnAniadir">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerViewTablaPuntosCabecera"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        tools:listitem="@layout/card_layout_tabla_puntos"/>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerViewTablaPuntos"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_below="@+id/recyclerViewTablaPuntosCabecera"
+                        tools:listitem="@layout/card_layout_tabla_puntos"/>
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerViewTablaPuntosTotal"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_below="@+id/recyclerViewTablaPuntos"
+                        tools:listitem="@layout/card_layout_tabla_puntos"/>
+                </RelativeLayout>
+
+            </RelativeLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_below="@+id/rl4">
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRegistrarReciclaje"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:background="@drawable/boton_verde_efecto"
+                    android:fontFamily="@font/open_sans"
+                    android:gravity="center_horizontal"
+                    android:layout_gravity="center_horizontal"
+                    android:text="REGISTRAR CANJE"
+                    android:textColor="@color/color_verde_oscuro"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="@null"
+                    app:cornerRadius="20dp" />
+            </LinearLayout>
+        </RelativeLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

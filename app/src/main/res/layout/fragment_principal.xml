@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/color_verde_oscuro"
+    tools:context=".PrincipalFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:context=".Login"
+            android:padding="25dp"
+            android:background="@color/color_verde_oscuro"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mis Puntos"
+                android:textSize="25sp"
+                android:layout_gravity="center"
+                android:textColor="@color/color_gris"
+                android:layout_marginBottom="10dp"
+                android:layout_marginTop="90dp"
+                android:textStyle="bold"
+                android:fontFamily="@font/open_sans"/>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center">
+
+                <ImageView
+                    android:id="@+id/imgFondoPuntos"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/fondo_puntos"/>
+
+                <TextView
+                    android:id="@+id/txtPuntos"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="50sp"
+                    android:textColor="@color/color_verde_oscuro"
+                    android:layout_centerVertical="true"
+                    android:layout_centerHorizontal="true"
+                    android:fontFamily="@font/open_sans"/>
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recompensas"
+                android:textSize="25sp"
+                android:layout_gravity="center"
+                android:textColor="@color/color_gris"
+                android:layout_marginBottom="10dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                android:fontFamily="@font/open_sans"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewRecompensas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:listitem="@layout/card_layout_recompensas"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Próximas Recompensas"
+                android:textSize="25sp"
+                android:layout_gravity="center"
+                android:textColor="@color/color_gris"
+                android:layout_marginBottom="10dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                android:fontFamily="@font/open_sans"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewProximasRecompensas"
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                tools:listitem="@layout/card_layout_proximas_recompensas"
+                />
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

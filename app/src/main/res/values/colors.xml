@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="color_verde_oscuro">#022318</color>
+    <color name="color_blanco">#fff</color>
+    <color name="color_gris">#b3b3b3</color>
+    <color name="color_gris_oscuro">#7C7777</color>
+    <color name="color_verde_amarillo">#d9f75c</color>
+    <color name="color_verde_medio">#29995e</color>
+    <color name="color_verde_claro">#8cc67e</color> //degradado
+    <color name="color_verde_agua">#39b59d</color>
+
+    <color name="color_rojo_Claro">#C67E7E</color>
+    <color name="color_rojo_Oscuro">#B53939</color>
+
+    <color name="transparente">#00000000</color>
+</resources>

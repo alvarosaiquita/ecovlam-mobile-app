@@ -1,0 +1,42 @@
+<resources>
+    <string name="title_activity_mapa">Mapa</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string-array name="materiales">
+        <item>Plástico</item>
+        <item>Papel</item>
+        <item>Metal</item>
+        <item>Vidrio</item>
+        <item>Batería</item>
+    </string-array>
+
+    <string-array name="genero">
+        <item>Masculino</item>
+        <item>Femenino</item>
+        <item>Otro</item>
+    </string-array>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="localidades">
+        <item>Cochinoca</item>
+        <item>Dr. Manuel Belgrano</item>
+        <item>El Carmen</item>
+        <item>Humahuaca</item>
+        <item>La Quiaca</item>
+        <item>Ledesma</item>
+        <item>Palpalá</item>
+        <item>Rinconada</item>
+        <item>San Antonio</item>
+        <item>San Pedro</item>
+        <item>Santa Bárbara</item>
+        <item>Santa Catalina</item>
+        <item>Susques</item>
+        <item>Tilcara</item>
+        <item>Tumbaya</item>
+        <item>Valle Grande</item>
+    </string-array>
+
+    <string name="prefs_file">com.ecovlam.firebase.PREFERENCE_FILE_KEY</string>
+    <string name="title_activity_maps_borrar">MapsActivityBorrar</string>
+</resources>

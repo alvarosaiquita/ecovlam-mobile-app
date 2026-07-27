@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/LayaoutPop"
+    android:layout_width="match_parent"
+    android:layout_height="250dp"
+    android:padding="2dp"
+    android:layout_gravity="center"
+    android:alpha="0.95"
+    android:background="@drawable/otorgar_puntos_bg"
+    android:backgroundTint="@color/color_verde_oscuro">
+
+
+
+
+    <LinearLayout
+        android:id="@+id/linearLayoutTitulo"
+        android:layout_width="350dp"
+        android:layout_height="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteY="15dp">
+
+        <TextView
+            android:id="@+id/txt_InfoTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Titulo"
+            android:textAlignment="center"
+            android:textColor="@color/color_gris" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/Blanco1"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:orientation="horizontal"
+        android:background="@color/color_blanco"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayoutTitulo"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="7dp"></LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/RelativeLayoutDireccion"
+        android:layout_width="350dp"
+        android:layout_height="0dp"
+        android:padding="5dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Blanco1"
+        tools:ignore="MissingConstraints">
+
+        <ImageView
+            android:id="@+id/ImgDireccion"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="0dp"
+            app:srcCompat="@mipmap/icono_localizacion" />
+
+        <TextView
+            android:id="@+id/txtDireccion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="100dp"
+            android:text="S.S. de Jujuy - Cnel.Otero 309"
+            android:textColor="@color/color_gris"
+            android:textSize="12dp" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/Blanco2"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:orientation="horizontal"
+        android:background="@color/color_blanco"
+        app:layout_constraintTop_toBottomOf="@id/RelativeLayoutDireccion">
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/RelativeLayoutDias"
+        android:layout_width="350dp"
+        android:layout_height="0dp"
+        android:padding="5dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Blanco2"
+        tools:ignore="MissingConstraints">
+
+        <ImageView
+            android:id="@+id/ImgDias"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginHorizontal="0dp"
+            app:srcCompat="@mipmap/icono_calendario" />
+
+        <TextView
+            android:id="@+id/txtDias"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="100dp"
+            android:textColor="@color/color_gris"
+            android:text="Lunes a Viernes"
+            android:textSize="12dp" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/Blanco3"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:orientation="horizontal"
+        android:background="@color/color_blanco"
+        app:layout_constraintTop_toBottomOf="@id/RelativeLayoutDias">
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/RelativeLayoutHora"
+        android:layout_width="350dp"
+        android:layout_height="0dp"
+        android:padding="5dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Blanco3"
+        tools:ignore="MissingConstraints">
+
+        <ImageView
+            android:id="@+id/ImgHora"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            app:srcCompat="@mipmap/icono_reloj" />
+
+        <TextView
+            android:id="@+id/txtHora"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="100dp"
+            android:textColor="@color/color_gris"
+            android:text="08:00-12:00 | 17:00-20:00"
+            android:textSize="12dp" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/Blanco4"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:orientation="horizontal"
+        android:background="@color/color_blanco"
+        app:layout_constraintTop_toBottomOf="@id/RelativeLayoutHora">
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/linearLayoutNombreLogo"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:padding="5dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/RelativeLayoutHora"
+        tools:ignore="MissingConstraints">
+
+
+        <LinearLayout
+            android:layout_width="70dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtpapel"
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Papel"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="@color/color_gris"
+                android:textSize="12dp" />
+            <ImageView
+                android:id="@+id/papel"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                app:srcCompat="@mipmap/icono_papel"/>
+            <TextView
+                android:id="@+id/txtPorcentaje_papel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="@color/color_gris"
+                android:text="100%"
+                android:textSize="12dp" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="70dp"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/txtplatico"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="@color/color_gris"
+                android:text="Plastico"
+                android:textSize="12dp" />
+            <ImageView
+                android:id="@+id/plastico"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:gravity="center"
+                app:srcCompat="@mipmap/icono_plastico" />
+            <TextView
+                android:id="@+id/txtPorcentaje_platico"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="@color/color_gris"
+                android:text="100%"
+                android:textSize="12dp" />
+        </LinearLayout>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="70dp"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/txtmetal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="@color/color_gris"
+                android:text="Metal"
+                android:textSize="12dp" />
+            <ImageView
+                android:id="@+id/metal"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:gravity="center"
+                app:srcCompat="@mipmap/icono_metal" />
+            <TextView
+                android:id="@+id/txtPorcentaje_metal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="@color/color_gris"
+                android:text="100%"
+                android:textSize="12dp" />
+        </LinearLayout>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="70dp"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/txtbateria"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="@color/color_gris"
+                android:text="Bateria"
+                android:textSize="12dp" />
+            <ImageView
+                android:id="@+id/baterias"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:gravity="center"
+                app:srcCompat="@mipmap/icono_bateria" />
+            <TextView
+                android:id="@+id/txtPorcentaje_bateria"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="@color/color_gris"
+                android:text="100%"
+                android:textSize="12dp" />
+        </LinearLayout>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="70dp"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/txtvidrio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="@color/color_gris"
+                android:text="Vidrio"
+                android:textSize="12dp" />
+            <ImageView
+                android:id="@+id/vidrio"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:gravity="center"
+                app:srcCompat="@mipmap/icono_vidrio" />
+            <TextView
+                android:id="@+id/txtPorcentaje_vidrio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="@color/color_gris"
+                android:text="100%"
+                android:textSize="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

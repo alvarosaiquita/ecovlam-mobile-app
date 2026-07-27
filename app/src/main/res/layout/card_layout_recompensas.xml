@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view"
+    android:layout_margin="2dp"
+    card_view:cardBackgroundColor="@color/color_verde_amarillo"
+    card_view:cardCornerRadius="30dp"
+    card_view:cardElevation="6dp"
+    card_view:contentPadding="4dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp"
+        android:paddingTop="8dp">
+
+        <TextView
+            android:id="@+id/txtNombreEmprendimiento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/color_verde_oscuro"
+            android:text="Senlú 'Comida Saludable'"
+            android:textSize="20sp"
+            android:fontFamily="@font/segoe_ui"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginEnd="16dp"
+            android:layout_marginRight="16dp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/txtDescuento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5% Descuento"
+            android:textColor="@color/color_verde_oscuro"
+            android:textSize="15sp"
+            android:fontFamily="@font/segoe_ui"
+            android:layout_below="@+id/txtNombreEmprendimiento"
+            android:layout_alignParentStart="true"/>
+
+        <TextView
+            android:id="@+id/txtPrecio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="50"
+            android:textColor="@color/color_verde_oscuro"
+            android:textSize="35sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/segoe_ui"
+            android:layout_below="@+id/txtNombreEmprendimiento"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentTop="true"
+            />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

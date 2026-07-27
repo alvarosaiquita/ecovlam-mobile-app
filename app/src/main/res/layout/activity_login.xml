@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/loginLayout">
+
+    <androidx.appcompat.widget.Toolbar
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:titleTextColor="@color/white"
+        android:elevation="8dp"
+        android:background="@drawable/color_degradado1"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:ignore="MissingConstraints">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:context=".Login"
+            android:padding="25dp"
+            android:background="@color/color_verde_oscuro"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="180dp"
+                android:layout_height="120dp"
+                android:layout_marginTop="95dp"
+                android:src="@mipmap/logo_ecovlam_blanco"
+                android:transitionName="logoImageTrans"
+                android:layout_gravity="center"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:orientation="vertical">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:id="@+id/txtfUsuario"
+                    android:hint="Correo electrónico"
+                    android:textColorHint="@color/color_gris"
+                    app:boxStrokeWidth="3dp"
+                    app:endIconMode="clear_text"
+                    android:outlineAmbientShadowColor="@color/color_gris"
+                    android:outlineSpotShadowColor="@color/color_gris"
+                    app:boxCornerRadiusBottomStart="30dp"
+                    app:boxCornerRadiusBottomEnd="30dp"
+                    app:boxCornerRadiusTopEnd="30dp"
+                    app:boxCornerRadiusTopStart="30dp"
+                    app:startIconDrawable="@drawable/icono_email"
+                    app:startIconTint="@color/color_gris"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/tieUsuario"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/segoe_ui"
+                        android:inputType="textEmailAddress" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:id="@+id/txtfContraseña"
+                    android:hint="Constraseña"
+                    android:textColorHint="@color/color_gris"
+                    app:boxStrokeWidth="3dp"
+                    app:passwordToggleEnabled="true"
+                    app:boxCornerRadiusBottomStart="30dp"
+                    app:boxCornerRadiusBottomEnd="30dp"
+                    app:boxCornerRadiusTopEnd="30dp"
+                    app:boxCornerRadiusTopStart="30dp"
+                    app:startIconDrawable="@drawable/icono_clave"
+                    app:startIconTint="@color/color_gris"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/tieContraseña"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/segoe_ui"
+                        android:inputType="textPassword"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView
+                    android:id="@+id/txtOlvideMiContraseña"
+                    android:layout_width="250dp"
+                    android:layout_height="wrap_content"
+                    android:textAlignment="textEnd"
+                    android:textSize="18sp"
+                    android:textColor="@color/color_verde_medio"
+                    android:fontFamily="@font/segoe_ui"
+                    android:layout_gravity="end"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="Olvidé mi contraseña"
+                    android:layout_marginBottom="12dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnIniciarSesion"
+                    android:layout_width="200dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="25dp"
+                    android:background="@drawable/boton_verde_efecto"
+                    android:text="INICIAR SESIÓN"
+                    android:textColor="@color/color_verde_oscuro"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/open_sans"
+                    android:textStyle="bold"
+                    app:backgroundTint="@null"
+                    app:cornerRadius="20dp" />
+
+                <TextView
+                    android:id="@+id/txtRegistracion"
+                    android:layout_width="300dp"
+                    android:layout_height="wrap_content"
+                    android:textAlignment="center"
+                    android:textSize="18sp"
+                    android:textColor="@color/color_verde_medio"
+                    android:fontFamily="@font/segoe_ui"
+                    android:layout_gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:textStyle="bold"
+                    android:text="¿No tienes cuenta?"
+                    android:layout_marginTop="15dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRegistroCorreo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/boton_registro_correo_efecto"
+                    android:text="Continuar con Correo"
+                    android:textColor="@color/color_verde_oscuro"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/open_sans"
+                    android:textStyle="bold"
+                    app:backgroundTint="@null"
+                    app:cornerRadius="20dp"
+                    app:icon="@drawable/icono_email"
+                    app:iconTint="@color/color_verde_oscuro"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRegistroGoogle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="20dp"
+                    android:background="@drawable/boton_registro_google_efecto"
+                    android:text="Continuar con Google"
+                    android:textColor="@color/color_verde_oscuro"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/open_sans"
+                    android:textStyle="bold"
+                    app:backgroundTint="@null"
+                    app:cornerRadius="20dp"
+                    app:icon="@mipmap/icono_google"
+                    app:iconTint="@color/color_verde_oscuro"
+                    app:iconSize="20dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:elevation="8dp"
+        app:srcCompat="@mipmap/superior_principal"
+        tools:ignore="MissingConstraints"/>
+
+</RelativeLayout>
